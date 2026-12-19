@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-openai
+python-dotenv
+# Optional: for richer logging
+rich
